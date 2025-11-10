@@ -1,0 +1,6 @@
+# learning_app/apps.py
+from django.apps import AppConfig
+
+class LearningAppConfig(AppConfig):
+    default_auto_field = 'django.db.models.BigAutoField'
+    name = 'lessons'
