@@ -10,4 +10,4 @@ PyJWT==2.10.1
 python-decouple==3.8
 rest-framework-simplejwt==0.0.2
 sqlparse==0.5.3
-requests==2.31.0
+requests==2.32.4
